@@ -1,0 +1,26 @@
+{
+  "dependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@langchain/core": "^1.5.7",
+    "@langchain/langgraph": "^1.8.2",
+    "@langchain/openai": "^1.9.1",
+    "langsmith": "^0.16.2",
+    "mongodb": "^8.0.0",
+    "mongodb-memory-server-core": "^12.1.0",
+    "pg": "^8.23.1",
+    "zod": "^4.6.7"
+  },
+  "scripts": {
+    "dev": "node --env-file-if-exists=.env --watch server.mjs",
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node scripts/run.mjs",
+    "traces": "node --env-file-if-exists=.env scripts/traces.mjs",
+    "examples": "node scripts/examples.mjs",
+    "test:restart": "node tests/restart.mjs",
+    "test:voice": "node tests/voice.mjs",
+    "test:api": "node tests/api.mjs",
+    "test:live": "node --env-file-if-exists=.env tests/live.mjs",
+    "test:resilience": "node tests/resilience.mjs"
+  },
+  "type": "module"
+}

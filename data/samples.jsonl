@@ -1,0 +1,10 @@
+{"input":"AC leaks | Green Park | 09:00","output":{"problem":"AC leaks","landmark":"Green Park","slot":"09:00","intent":"visit"}}
+{"input":"फ्रिज बंद है | स्कूल | 11:00","output":{"problem":"फ्रिज बंद है","landmark":"स्कूल","slot":"11:00","intent":"visit"}}
+{"input":"Washer stuck | Lake | 14:00","output":{"problem":"Washer stuck","landmark":"Lake","slot":"14:00","intent":"visit"}}
+{"input":"पंखा खराब है | मंदिर | 16:00","output":{"problem":"पंखा खराब है","landmark":"मंदिर","slot":"16:00","intent":"visit"}}
+{"input":"Actually, I will not be home","output":{"problem":null,"landmark":null,"slot":null,"intent":"absent"}}
+{"input":"शायद दोपहर बाद","output":{"problem":null,"landmark":null,"slot":null,"intent":"unclear"}}
+{"input":"Burning smell","output":{"problem":"Burning smell","landmark":null,"slot":null,"intent":"urgent"}}
+{"input":"फोन मत करना","output":{"problem":null,"landmark":null,"slot":null,"intent":"stop"}}
+{"input":"कितना खर्च होगा?","output":{"problem":null,"landmark":null,"slot":null,"intent":"question"}}
+{"input":"जलने की गंध | बैंक | 09:00","output":{"problem":"जलने की गंध","landmark":"बैंक","slot":"09:00","intent":"urgent"}}

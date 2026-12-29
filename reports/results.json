@@ -1,0 +1,196 @@
+{
+  "results": [
+    {
+      "id": 1,
+      "key": "7",
+      "text": "",
+      "action": "human",
+      "reason": "Invalid keypad response"
+    },
+    {
+      "id": 2,
+      "key": null,
+      "text": "",
+      "action": "human",
+      "reason": "No answer. Retry later."
+    },
+    {
+      "id": 3,
+      "key": "1",
+      "text": "Actually, I will not be home",
+      "action": "human",
+      "reason": "Confirmation withdrawn. Arrange another day."
+    },
+    {
+      "id": 4,
+      "key": "1",
+      "text": "Come sometime after lunch, maybe",
+      "action": "human",
+      "reason": "Clarify problem, landmark or exact time"
+    },
+    {
+      "id": 5,
+      "key": "3",
+      "text": "AC leaking | Park | 09:00",
+      "action": "human",
+      "reason": "Requested slot full. Offer another time."
+    },
+    {
+      "id": 6,
+      "key": "1",
+      "text": "Burning smell from the fridge | Bank | 11:00",
+      "action": "human",
+      "reason": "Urgent appliance hazard. Escalate immediately."
+    },
+    {
+      "id": 7,
+      "key": "1",
+      "text": "How much will the repair cost?",
+      "action": "human",
+      "reason": "No matching price. Request estimate.",
+      "answer": "I do not know the cost. I will ask a specialist."
+    },
+    {
+      "id": 8,
+      "key": "1",
+      "text": "Do not call me again",
+      "action": "suppress",
+      "reason": "No further calls. Review visit offline."
+    },
+    {
+      "id": 9,
+      "key": "2",
+      "text": "",
+      "action": "cancel",
+      "reason": "Customer cancelled",
+      "fill": {
+        "customer": 11,
+        "reason": "First preapproved standby for released slot"
+      }
+    },
+    {
+      "id": 10,
+      "key": "1",
+      "text": "फ्रिज ठंडा नहीं करता | मंदिर के पास | 16:00",
+      "action": "book",
+      "reason": "Confirmed with complete details"
+    }
+  ],
+  "schedule": [
+    {
+      "technician": "Asha",
+      "slot": "09:00",
+      "customer": "Home 1",
+      "status": "hold"
+    },
+    {
+      "technician": "Asha",
+      "slot": "11:00",
+      "customer": "Home 4",
+      "status": "hold"
+    },
+    {
+      "technician": "Asha",
+      "slot": "14:00",
+      "customer": "Home 7",
+      "status": "hold"
+    },
+    {
+      "technician": "Asha",
+      "slot": "16:00",
+      "customer": "Home 10",
+      "status": "confirmed"
+    },
+    {
+      "technician": "Dev",
+      "slot": "09:00",
+      "customer": "Home 2",
+      "status": "hold"
+    },
+    {
+      "technician": "Dev",
+      "slot": "11:00",
+      "customer": "Home 5",
+      "status": "hold"
+    },
+    {
+      "technician": "Dev",
+      "slot": "14:00",
+      "customer": "Home 8",
+      "status": "hold"
+    },
+    {
+      "technician": "Neel",
+      "slot": "09:00",
+      "customer": "Home 3",
+      "status": "hold"
+    },
+    {
+      "technician": "Neel",
+      "slot": "11:00",
+      "customer": "Home 6",
+      "status": "hold"
+    },
+    {
+      "technician": "Neel",
+      "slot": "14:00",
+      "customer": "Home 11",
+      "status": "waitlist"
+    }
+  ],
+  "human": [
+    {
+      "id": 1
+    },
+    {
+      "id": 2
+    },
+    {
+      "id": 3
+    },
+    {
+      "id": 4
+    },
+    {
+      "id": 5
+    },
+    {
+      "id": 6
+    },
+    {
+      "id": 7
+    },
+    {
+      "id": 8
+    }
+  ],
+  "sample": {
+    "_id": "6b3389ea189f373152cb40b8",
+    "run": "0bce2cd1-66b0-480f-a3fc-5df77cee9eae",
+    "id": 6,
+    "key": "1",
+    "text": "Burning smell from the fridge | Bank | 11:00",
+    "full": [
+      "09:00",
+      "14:00"
+    ],
+    "transcript": [
+      "Press 1 to confirm tomorrow’s visit, 2 to cancel, 3 to reschedule.",
+      "1",
+      "Confirmed.",
+      "What is the problem, nearby landmark and preferred slot? / समस्या, नज़दीकी जगह और समय बताएं।",
+      "Burning smell from the fridge | Bank | 11:00",
+      "Urgent appliance hazard. Escalate immediately."
+    ],
+    "details": {
+      "problem": "Burning smell from the fridge",
+      "landmark": "Bank",
+      "slot": "11:00",
+      "intent": "urgent"
+    },
+    "action": "human",
+    "reason": "Urgent appliance hazard. Escalate immediately.",
+    "human": true
+  },
+  "duplicate": "rejected 23505"
+}

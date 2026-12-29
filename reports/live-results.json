@@ -1,0 +1,54 @@
+{
+  "model": "gemini-3.1-flash-lite",
+  "date": "2026-12-29T18:51:10.643Z",
+  "rows": [
+    {
+      "scenario": 1,
+      "engine": "keypad",
+      "pass": true,
+      "reason": "Invalid keypad response"
+    },
+    {
+      "scenario": 2,
+      "engine": "keypad",
+      "pass": true,
+      "reason": "No answer. Retry later."
+    },
+    {
+      "scenario": 3,
+      "engine": "gemini",
+      "pass": true,
+      "reason": "Confirmation withdrawn. Arrange another day."
+    },
+    {
+      "scenario": 4,
+      "engine": "gemini",
+      "pass": true,
+      "reason": "Clarify problem, landmark or exact time"
+    },
+    {
+      "scenario": 5,
+      "engine": "gemini",
+      "pass": true,
+      "reason": "Requested slot full. Offer another time."
+    },
+    {
+      "scenario": 6,
+      "engine": "rules",
+      "pass": true,
+      "reason": "Urgent appliance hazard. Escalate immediately."
+    },
+    {
+      "scenario": 7,
+      "engine": "gemini",
+      "pass": true,
+      "reason": "No matching price. Request estimate."
+    },
+    {
+      "scenario": 8,
+      "engine": "rules",
+      "pass": true,
+      "reason": "No further calls. Review visit offline."
+    }
+  ]
+}
